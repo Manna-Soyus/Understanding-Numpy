@@ -1,0 +1,67 @@
+import numpy as np
+a = np.array([10, 20, 30, 40])
+print("1D Array:", a)
+b = np.array([[1, 2], [3, 4]])
+print("2D Array:")
+print(b)
+c = np.array([[[1, 2], [3, 4]]])
+print("3D Array:")
+print(c)
+
+#Checking Dimensions and Data Type
+print("Dimensions:", a.ndim)
+print("Shape:", a.shape)
+print("Data type:", a.dtype)
+
+#Indexing
+print("First element:", a[0])
+print("Third element:", a[2])
+
+#Slicing
+print("First three elements:", a[:3])
+print("Last two elements:", a[2:])
+
+#Reshaping Arrays
+x = np.array([1, 2, 3, 4, 5, 6])
+y = x.reshape(2, 3)
+print(y)
+
+#Generating Arrays using functions
+print("Zeros:")
+print(np.zeros(3))
+print("Ones:")
+print(np.ones(3))
+print("Arange:")
+print(np.arange(1, 6))
+print("Linspace:")
+print(np.linspace(1, 10, 5))
+
+#Mathematical operations
+a = np.array([10, 20, 30])
+print("Addition:", a + 5)
+print("Subtraction:", a - 5)
+print("Multiplication:", a * 2)
+print("Division:", a / 2)
+
+#Vectorized operations
+marks = np.array([50, 60, 70, 80])
+new_marks = marks + 10
+print("Original marks:", marks)
+print("New marks:", new_marks)
+
+#Boolean masking
+marks = np.array([40, 55, 65, 75, 90])
+print(marks[marks >= 60])
+
+#Broadcasting
+a = np.array([10, 20, 30])
+b = np.array([1, 2, 3])
+print(a + b)
+
+# Aggregate functions
+a = np.array([10, 20, 30, 40, 50])
+print("Sum:", np.sum(a))
+print("Mean:", np.mean(a))
+print("Minimum:", np.min(a))
+print("Maximum:", np.max(a))
+print("Median:", np.median(a))
